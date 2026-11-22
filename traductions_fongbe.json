@@ -2404,6 +2404,211 @@
         "Refrain : le bloc de 7 lignes (« Yɛsinsɛn ɖo fi… ») n'était écrit qu'une fois, après le couplet 1 ; il correspond au refrain français (« Le Saint-Esprit est là… »).",
         "La lettre « Ð » (eth) est convertie en « Ɖ »."
       ]
-    }
-  ]
+    },
+
+  {
+    "livre": "FƆNGBE HAN",
+    "han": 1,
+    "reference": "Han 1",
+    "chant_id": "anc-001",
+    "titre_francais": "Tu as changé mon deuil en une danse victorieuse,",
+    "titre_fongbe": "A zé aluwɛ ce húzú ɖuɖeji han",
+    "refrain": null,
+    "couplets": [
+      {
+        "ordre": 1,
+        "lignes": [
+          "A zé aluwɛ ce húzú ɖuɖeji han",
+          "Bo súnsún ɖasin nu mi",
+          "A zé aluwɛ ce húzú ɖuɖeji han",
+          "Bo na mi awǎjíjɛ",
+          "Ayixa ce ni ji han dó kpa susu nu we",
+          "Ni ma nɔ abwɛ ó",
+          "Mavɔmavɔ, Mawu (ce)",
+          "Nyɛ ná nɔ kpa we káká sɔ́yi!"
+        ]
+      }
+    ],
+    "audioUrl": "https://sacyma.github.io/cantiques-data/Audios/han1.mp3",
+    "source": "saisie manuelle",
+    "a_verifier": []
+  },
+  {
+    "livre": "FƆNGBE HAN",
+    "han": 7,
+    "reference": "Han 7",
+    "chant_id": "anc-007",
+    "titre_francais": "Louange et honneur et gloire soient à",
+    "titre_fongbe": "Kpikpa yɛyi kpo susu (kpo) nu Mawu",
+    "refrain": [
+      "Mi kpa ɛ, mi kpa, mi (nɔ) xoɖɛ mɛ wiwe lɛ",
+      "Mi kpa ɛ, mi kpa ɛ sɔ yi",
+      "Mavɔ mavɔ Aleluya"
+    ],
+    "couplets": [
+      {
+        "ordre": 1,
+        "lignes": [
+          "Kpikpa yɛyi kpo susu (kpo) nu Mawu",
+          "Susu nu Mawu, susu nu Mawu",
+          "Kpikpa yɛyi kpo susu (kpo) nu Mawu",
+          "Sɔ yi mavɔ mavɔ",
+          "Kpikpa yɛyi kpo susu (kpo) nu Mawu",
+          "Susu nu Mawu, susu nu Mawu",
+          "Kpikpa yɛyi kpo susu (kpo) nu Mawu",
+          "Sɔ yi mavɔ mavɔ"
+        ]
+      }
+    ],
+    "audioUrl": "https://sacyma.github.io/cantiques-data/Audios/han7.mp3",
+    "source": "saisie manuelle",
+    "a_verifier": [
+      "Refrain déduit : le bloc de 3 lignes (« Mi kpa ɛ… ») est séparé du couplet et correspond au refrain français du n°7 (« Louez ! Louez ! Priez Dieu… »)."
+    ]
+  },
+  {
+    "livre": "FƆNGBE HAN",
+    "han": 8,
+    "reference": "Han 8",
+    "chant_id": "anc-008",
+    "titre_francais": "Notre Dieu est vivant chante Alléluia",
+    "titre_fongbe": "Mawu mitɔn ɖo gbɛ nɔ ke Aleluya",
+    "refrain": null,
+    "couplets": [
+      {
+        "ordre": 1,
+        "lignes": [
+          "Mawu mitɔn ɖo gbɛ nɔ ke Aleluya",
+          "Jezu ɖo mi mɛ, nɔ ke Aleluya",
+          "Gbɛ tɔn nyi nuɖuɖu é wɛ mi nɔ ɖu",
+          "Ɖɔ Aklunɔ Jezu bo ɖɔ ɛ kpɔn",
+          "Nɔvi lɛ nɔ kplé",
+          "Nuɖe (sɔ) nyɔ hu mɔ a",
+          "Ɖo ɖo Gbigbɔ mɛ ɔ nɔvi wɛ mi nyi",
+          "Ɖokpo nyinyi ɔ",
+          "Nɔ ɖe agbaza ɔ xlɛ",
+          "Jezu (wɛ) nyi nujɔnu mitɔnmitɔn"
+        ]
+      }
+    ],
+    "audioUrl": "https://sacyma.github.io/cantiques-data/Audios/han8.mp3",
+    "source": "saisie manuelle",
+    "a_verifier": [
+      "Le fongbe a 10 lignes, le français 9."
+    ]
+  },
+  {
+    "livre": "FƆNGBE HAN",
+    "han": 10,
+    "reference": "Han 10",
+    "chant_id": "anc-010",
+    "titre_francais": "Abba, cher Père ! Abba, cher Père !",
+    "titre_fongbe": "Tɔ́ vívɛ́ná! Tɔ́ vívɛ́ná!",
+    "refrain": null,
+    "couplets": [
+      {
+        "ordre": 1,
+        "lignes": [
+          "Tɔ́ vívɛ́ná! Tɔ́ vívɛ́ná!",
+          "Xomɛ hunmǐ bɔ mǐ nyí vǐ Towe,",
+          "Tɔ́ vívɛ́ná!",
+          "Yɛ mǐtɔn mɛ ɔ, mǐ nɔ sɛn we;",
+          "Kpó Klísu kpó ɖo nǔgbó mɛ",
+          "Tɔ́ vívɛ́ná! mǐ yí wǎn nú We!"
+        ]
+      }
+    ],
+    "audioUrl": "https://sacyma.github.io/cantiques-data/Audios/han10.mp3",
+    "source": "saisie manuelle",
+    "a_verifier": []
+  },
+  {
+    "livre": "FƆNGBE HAN",
+    "han": 32,
+    "reference": "Han 32",
+    "chant_id": "anc-032",
+    "titre_francais": "Jésus est tout, oui tout pour moi",
+    "titre_fongbe": "Jezu wɛ nyi nu bi nu mi",
+    "refrain": null,
+    "couplets": [
+      {
+        "ordre": 1,
+        "lignes": [
+          "Jezu wɛ nyi nu bi nu mi",
+          "Nutɛ un na lɛ́ vɔ jlo ?",
+          "Un yí wǎn n'i asú ce ɖɔhun;",
+          "(A)xɔ́sú ce hwlɛ́ngántɔ́ ce",
+          "Linlin mitɔn ɖagbe lɛ",
+          "Ma sixu kpéwú bo wa jlo tɔ",
+          "Klísu ɖokpó",
+          "Jɛn sixu kpéwu",
+          "Klísu wɛ nyi gbɛ ce!"
+        ]
+      },
+      {
+        "ordre": 2,
+        "lignes": [
+          "Jezu wɛ nyi nu bi nu mi",
+          "Nutɛ un na lɛ́ vɔ jlo ?",
+          "E ma sixú jlɛ́ ɛ dó nuɖe wu",
+          "Nǔ tɔn nɔ jɛ ce ji",
+          "Enyi mǐ hun ayi mǐtɔn lɛ ni ɔ",
+          "Mǐ nɔ ɖo susu wɛ hwebǐnu",
+          "Mǐ ɖó nǔ bǐ ɖo éyɛ mɛ",
+          "Klísu, gbɛ mǐtɔn!"
+        ]
+      },
+      {
+        "ordre": 3,
+        "lignes": [
+          "Jezu wɛ nyi nu bi nu mi",
+          "Nutɛ un na lɛ́ vɔ jlo ?",
+          "Un dovɛnu jlo gbɛ élɔ tɔn (lɛɛ)",
+          "Bo na dó tunwun Aklunɔ",
+          "Un jló ná nɔ ɖu i hwebǐnu",
+          "Bo na nɔ tiin ɖo xwetɔn gbe",
+          "hwe lɛ bǐnu",
+          "Kpó nɔvi lɛ́ɛ kpó",
+          "Ɖò Agun tɔn mɛ"
+        ]
+      }
+    ],
+    "audioUrl": "https://sacyma.github.io/cantiques-data/Audios/han32.mp3",
+    "source": "saisie manuelle",
+    "a_verifier": [
+      "Couplet 3 : les lignes « Bo na nɔ tiin ɖo xwetɔn gbe » et « hwe lɛ bǐnu » sont gardées séparées, comme saisies.",
+      "La lettre « Ð » (eth) de « Ðò Agun » est convertie en « Ɖ »."
+    ]
+  },
+  {
+    "livre": "FƆNGBE HAN",
+    "han": 35,
+    "reference": "Han 35",
+    "chant_id": "anc-035",
+    "titre_francais": "Christ, tu es la vie,",
+    "titre_fongbe": "Klisu hwi wɛ nyi gbɛ",
+    "refrain": null,
+    "couplets": [
+      {
+        "ordre": 1,
+        "lignes": [
+          "Klisu hwi wɛ nyi gbɛ",
+          "Hwi wɛ un nɔ ylɔ",
+          "Gbɛ towe e ɖo nyɛ mɛ e un (nɔ) wlibona",
+          "A nɔ nɔ Yɛ ce mɛ",
+          "Jezu Klisu hwi wɛ nyi gbɛ",
+          "Kan tuntun ce",
+          "A ɖo nyikɔ ɖe kpowun ǎ",
+          "Nu taju wɛ a nyi"
+        ]
+      }
+    ],
+    "audioUrl": "https://sacyma.github.io/cantiques-data/Audios/han35.mp3",
+    "source": "saisie manuelle",
+    "a_verifier": [
+      "« ă » du texte saisi converti en « ǎ »."
+    ]
+  }
+]
+
 }
