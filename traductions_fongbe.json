@@ -55,6 +55,74 @@
       ],
       "audioUrl": "https://sacyma.github.io/cantiques-data/Audios/han2.mp3"
     },
+
+
+{
+  "livre": "FƆNGBE HAN",
+  "han": 3,
+  "reference": "Han 3",
+  "chant_id": "anc-003",
+  "titre_francais": "Chantez des louanges au Seigneur",
+  "titre_fongbe": "Mi ji kpikpa han lɛɛ nu Aklunɔ mǐtɔn",
+  "refrain": null,
+  "couplets": [
+    {
+      "ordre": 1,
+      "lignes": [
+        "Mi ji kpikpa han lɛɛ nu Aklunɔ mǐtɔn",
+        "Jeluzalɛmu wɛ nyi nɔtɛn tɔn egbe din",
+        "Mi ɖɔ ɖagbe e é (nɔ) wa lɛ e bo kpa susu nii",
+        "Mǐ vǐtɔn lɛ wɛ nyi nɔtɛn tɔn egbe din"
+      ],  "refrain": [ "Wa kpɔn Syɔn wɛ hwlɛngan nɔ gosin,",
+        "Mawu kpla mǐ xwe nɔtɛn ɖagbe ɖe",
+        "Mi ni jɛ awa, xomɛ mitɔn ni hun",
+        "Mi ni jɛ awa, xomɛ mitɔn ni hun"]
+    },
+    {
+      "ordre": 2,
+      "lignes": [
+        "A nɔ nɔ kpɔ xa mɛ e nyi towe lɛ e",
+        "Nyikɔ towe nyɔ gbɔn gbɛ ɔ bixwii mɛ",
+        "Mɛ wiwe lɛ bi nɔ kpa susu nu we",
+        "Syɔn wɛ e nɔ mɔ vivi towe ɖe"
+       
+      ],  "refrain": [ "Ɛɛn Agun lɛ nɔ ɖo xwixwedo we wɛ",
+        "A nyi Aklunɔ, nu e ba (wɛ) ayixa mǐtɔn ɖe e",
+        "Dɔkun mǐtɔn nu mima mǐtɔn",
+        "Dɔkun mǐtɔn nu mima mǐtɔn"]
+    },
+    {
+      "ordre": 3,
+      "lignes": [
+        "Mɛ wɛ ka sixu nɔ tɛn mimɛ tɔn mɛ ?",
+        "Mɛ wɛ na yi so mimɛ Mawu tɔn ji ?",
+        "Mɛ e nɔ ba Aklunɔ ɔ kpó ayi mimɛ kpó lɛ e",
+        "Mɛ e nɔ wa nukɔn tɔn hwebinu lɛ e"
+       
+      ],  "refrain": [ "Mɛ e ɖo gbɛ lɛ e bi ni nɔ ba Aklunɔ",
+        "Axɔsu ɔ wa, mi hun hɔn mitɔn lɛ",
+        "É jlo na sa xwé nyi ayi mitɔn lɛ mɛ",
+        "É jlo na sa xwé nyi ayi mitɔn lɛ mɛ"]
+    },
+    {
+      "ordre": 4,
+      "lignes": [
+        "Mawu kpo gbɛtɔ kpo bi huzu ɖokpo",
+        "Emanuwɛli : Mawu ɖo kpɔ xa mi",
+        "Mawuvi lɛ mi wa e ko blo nu lɛ bi",
+        "Klisu kpo Agun ɔ kpo : Mawu nyi ɖokpo xa gbɛtɔ"
+       
+      ],  "refrain": [ "Gbɛtɔ lɛ bi ni ɖo bgesisɔ mɛ",
+        "Aklunɔ na wa bo na ɖu Axɔsu",
+        "Xomɛ ni hun mi Axɔsu ɖu(ɖu) tɔn wa",
+        "Xomɛ ni hun mi Axɔsu ɖu(ɖu) tɔn wa"]
+    }
+  ],
+  "audioUrl": "https://sacyma.github.io/cantiques-data/Audios/han3.mp3"
+},
+
+
+    
     {
       "livre": "FƆNGBE HAN",
       "han": 4,
